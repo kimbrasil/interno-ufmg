@@ -4,7 +4,7 @@
 
 - **Nome:** Interno UFMG - Rotas e Horários
 - **Versão:** 2.1.0
-- **Autor:** Bruno Bicalho - UFMG (PRA — Pró-Reitoria de Administração, https://ufmg.br/pra/)
+- **Autor:** Bruno Bicalho - UFMG
 - **Licença:** GPL-2.0+
 - **Text Domain:** `interno-ufmg`
 
@@ -20,7 +20,7 @@ O sistema modela a operação com suporte a múltiplas linhas, variantes de traj
 O plugin está estruturado para suportar múltiplos pontos de acesso aos dados, garantindo performance e disponibilidade:
 
 ### 1. Camada Administrativa (WP-Admin)
-Gerenciada pelo menu **Interno UFMG**, permite que gestores da PRA-UFMG mantenham a operação atualizada:
+Gerenciada pelo menu **Interno UFMG**, permite que gestores da página da PRA-UFMG mantenham a operação atualizada:
 - **CPTs Dedicados:** `interno_linha` e `interno_ponto` armazenam os dados de rotas e pontos de parada com metadados georreferenciados.
 - **Importador de Dados:** Ferramenta que processa arquivos JSON e CSV, permitindo atualizações em massa ou importação de datasets padronizados.
 - **Calendário Acadêmico:** Definição de períodos de funcionamento, permitindo a gestão inteligente de grades de horários (aulas, férias, feriados).
@@ -304,7 +304,7 @@ interno-ufmg/
 | Dados | CPTs `interno_linha` / `interno_ponto` + fallback JSON em `/data` |
 | Frontend | Vanilla JS, Leaflet 1.9.4 + leaflet-ant-path (unpkg), OpenStreetMap tiles |
 | PWA | Manifest dinâmico, Service Worker (Cache API), localStorage |
-| Estilos | CSS custom properties, mobile-first, tokens PRA-UFMG, WCAG 2.1 AA |
+| Estilos | CSS custom properties, mobile-first, WCAG 2.1 AA |
 | Build | Nenhum — sem dependências de build; sem Composer/WP-CLI obrigatórios |
 
 ---
@@ -312,7 +312,7 @@ interno-ufmg/
 ## 🤝 Contribuição e Suporte
 
 - Constantes úteis definidas no bootstrap: `INTERNO_UFMG_VERSION`, `INTERNO_UFMG_FILE`, `INTERNO_UFMG_DIR`, `INTERNO_UFMG_URL`, `INTERNO_UFMG_BASENAME`.
-- Bugs e melhorias: abra uma issue no repositório do projeto ou fale com a **PRA-UFMG** (https://ufmg.br/pra/).
+- Bugs e melhorias: abra uma issue no repositório do projeto.
 
 ---
 
@@ -321,5 +321,5 @@ interno-ufmg/
 | Item | Detalhes |
 |---|---|
 | Licença | **GPL-2.0+** |
-| Autor | **Bruno Bicalho - UFMG** — https://ufmg.br/pra/ |
+| Autor | **Bruno Bicalho - UFMG**|
 | Versão | **2.1.0** |
