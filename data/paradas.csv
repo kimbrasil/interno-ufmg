@@ -1,0 +1,50 @@
+﻿idParada,nome,linhasAtendidas,latitude,longitude,categoria,descricao
+P01,Escola de Música (Ida),Linha 01; Linha 02 (Todas); Linha 03 (Todas); Linha 04 (Todas),-19.86287799458614,-43.961197296562915,Ponto de Origem/Destino,Parada em frente à Escola de Música
+P02,Belas Artes (Ida),Linha 01; Linha 02 (Todas); Linha 03 (Todas); Linha 04 (Todas),-19.864005462253772,-43.96029825730666,Parada Regular,Parada em frente à Escola de Belas Artes
+P03,CAD 2 - Letras - Ciência da Informação - FAFICH (Ida),Linha 01; Linha 02 (Todas),-19.865026983179526,-43.961424437234214,Parada Regular,Parada em frente ao CAD 2 - Letras - Ciência da Informação - FAFICH
+P04,Reitoria - FACE (Ida),Linha 01; Linha 02 (Todas),-19.866801812650163,-43.963722425199386,Parada Regular,Parada em frente à Reitoria - FACE
+P05,Praça de Serviços – Biblioteca Universitária – Reitoria (Ida),Linha 01; Linha 02 (Todas); Linha 03 (Todas); Linha 04 (Todas),-19.866306847634856,-43.9652399167434,Parada Regular,Parada em frente à Praça de Serviços – Biblioteca Universitária – Reitoria
+P06,Unidade Administrativa III,Linha 01; Linha 02 (Todas); Linha 03 (Todas) (Volta),-19.862289079650914,-43.96406056180162,Parada Regular,Parada em frente à Unidade Administrativa III
+P07,Unidade Administrativa II (Ida),Linha 01; Linha 02 (Todas),-19.862539674966527,-43.96713237253709,Parada Regular,Parada em frente à Unidade Administrativa II
+P08,Av. Antônio Abrahão Caram (em frente ao Restaurante Farroupilha) (Ida),Linha 01; Linha 02 (Todas),-19.8626495277957,-43.96993297019641,Parada Regular,Parada em frente à Av. Antônio Abrahão Caram (em frente ao Restaurante Farroupilha)
+P09,Centro Esportivo Universitário - CEU (Ida),Linha 01; Linha 02 (Todas),-19.86634692381805,-43.97313237352062,Parada Regular,Parada em frente ao Centro Esportivo Universitário - CEU
+P10,Veterinária (Lado de Fora) - CEU  (Ida),Linha 01; Linha 02 (Todas),-19.868652895489674,-43.97225744035409,Parada Regular,Parada em frente à Veterinária (Lado de Fora) - CEU
+P11,Centro de Treinamento Esportivo - CTE (Ida),Linha 01; Linha 02 (Todas),-19.869852627120906,-43.97545081272303,Parada Regular,Parada em frente ao Centro de Treinamento Esportivo - CTE
+P12,Av.Presidente Carlos Luz (em frente McDonald's) (Ida),Linha 01; Linha 02 (Todas); Linha 04 (Atendimento ao ponto McDonald's e/ou BH-Tec),-19.87334489433249,-43.97710039322493,Parada Regular,Parada em frente à Av. Presidente Carlos Luz (em frente ao McDonald's)
+P13,EEFFTO (Volta),Linha 01; Linha 02 (Todas); Linha 04 (Todas),-19.876632574930333,-43.97571363916382,Parada Regular,Parada em frente à EEFFTO
+P14,Odontologia (Volta),Linha 01; Linha 02 (Todas); Linha 04 (Todas),-19.87328246300903,-43.97348575014181,Parada Regular,Parada em frente à Odontologia
+P15,Veterinária - Estação Ecológica (Volta),Linha 01; Linha 02 (Todas); Linha 04 (Todas),-19.871816972689945,-43.97046642831759,Parada Regular,Parada em frente à Veterinária - Estação Ecológica
+P16,Farmácia (Volta),Linha 01; Linha 02 (Todas); Linha 04 (Todas),-19.87024439190227,-43.96839369702036,Parada Regular,Parada em frente à Farmácia
+P17,Restaurante Universitário Setorial II (Volta),Linha 01; Linha 02 (Todas); Linha 04 (Todas),-19.869982361625382,-43.96667044024115,Parada Regular,Parada em frente ao Restaurante Universitário Setorial II
+P18,Física – Engenharia Elétrica (Volta),Linha 01; Linha 02 (Todas),-19.870752293238624,-43.96531645193499,Parada Regular,Parada em frente ao Departamento de Física - Engenharia Elétrica
+P19,CNEN / CDTN (Volta),Linha 01; Linha 02 (Todas),-19.873184994054483,-43.966534085339894,Parada Regular,Parada em frente ao CNEN / CDTN
+P20,Centro de Pesquisa e Recursos Hídricos (CPH) - Túnel de Vento (Volta),Linha 01; Linha 02 (Todas),-19.874441354711273,-43.967735795957495,Parada Regular,Parada em frente ao Centro de Pesquisa e Recursos Hídricos (CPH) - Túnel de Vento
+P21,CNEN / CDTN - Final da Linha 9502 (Volta),Linha 01; Linha 02 (Todas),-19.87318008718384,-43.96626798814181,Parada Regular,Parada em frente ao CNEN / CDTN - Final da Linha 9502
+P22,CAD 3 - Química - Colégio Técnico (COLTEC) (Volta),Linha 01; Linha 02 (Todas),-19.870788120876036,-43.9650737061928,Parada Regular,Parada em frente ao CAD 3 - Química - Colégio Técnico (COLTEC)
+P23,ICEX - Engenharia (Volta),Linha 01; Linha 02 (Todas); Linha 04 (Todas),-19.869555795528473,-43.963949680063905,Parada Regular,Parada em frente ao ICEX - Engenharia
+P24,Geociências (Volta),Linha 02 (Todas); Linha 04 (Todas),-19.86872536254893,-43.96290638484716,Parada Regular,Parada em frente ao Geociências
+P25,Restaurante Universitário Setorial I (Entrada Rampa) (Volta),Linha 02 (Todas); Linha 04 (Todas),-19.8689961617339,-43.960109940258924,Parada Regular,Parada em frente ao Restaurante Universitário Setorial I (Entrada Rampa)
+P26,FAE - Centro Pedagógico (Volta),Linha 02 (Todas); Linha 04 (Todas),-19.867834336840456,-43.958552358960816,Parada Regular,Parada em frente ao FAE - Centro Pedagógico
+P27,Creche da UFMG (Volta),Linha 02 (Todas); Linha 04 (Todas),-19.864795131981317,-43.95928985684761,Parada Regular,Parada em frente à Creche da UFMG
+P28,Belas Artes (Volta),Linha 01; Linha 02 (Todas); Linha 03 (Todas); Linha 04 (Todas),-19.863942344424277,-43.9600520561966,Parada Regular,Parada em frente ao Belas Artes
+P29,Escola de Música (Volta),Linha 01; Linha 02 (Todas); Linha 03 (Todas); Linha 04 (Todas),-19.862868916085574,-43.96100450532476,Parada Regular,Parada em frente à Escola de Música
+P30,CAD 2 - Letras - Ciência da Informação - FAFICH (Volta),Linha 01; Linha 03 (Todas),-19.865724373667415,-43.961750820377226,Parada Regular,Parada em frente ao CAD 2 - Letras - Ciência da Informação - FAFICH
+P31,Creche da UFMG (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.86519700179325,-43.95928709454078,Parada Regular,Parada em frente à Creche da UFMG
+P32,FAE - Centro Pedagógico (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.867799194741085,-43.958920546798744,Parada Regular,Parada em frente ao FAE - Centro Pedagógico
+P33,Restaurante Universitário Setorial I (Entrada Rampa) (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.868837316782614,-43.96027282842894,Parada Regular,Parada em frente ao Restaurante Universitário Setorial I (Entrada Rampa)
+P34,ICEX - FACE,Linha 03 (Todas) (Ida); Linha 04 (Todas) (Ida); Linha 01 (Volta),-19.8682506314667,-43.96359821849866,Parada Regular,Parada em frente ao ICEX - FACE
+P35,CAD 1 - ICB (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.86720214489026,-43.96725778862436,Parada Regular,Parada em frente ao CAD 1 - ICB
+P36,Biotério Central - ICB (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.86854229636154,-43.967920147732734,Parada Regular,Parada em frente ao Biotério Central - ICB
+P37,Farmácia (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.870043672302177,-43.968596159091305,Parada Regular,Parada em frente à Farmácia
+P38,Veterinária - Estação Ecológica (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.871481650764963,-43.970445558741844,Parada Regular,Parada em frente à Veterinária - Estação Ecológica
+P39,Odontologia (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.87283785450227,-43.97344409249714,Parada Regular,Parada em frente à Odontologia
+P40,EEFFTO (Ida),Linha 03 (Todas); Linha 04 (Todas),-19.876394774914708,-43.97594804676533,Parada Regular,Parada em frente ao EEFFTO
+P41,Av.Presidente Carlos Luz (em frente McDonald's) (Ida),Linha 03 (Todas),-19.87339309568137,-43.976607144376736,Parada Regular,Parada em frente ao McDonald's
+P42,CEU - Veterinária (Lado de Fora) (Ida),Linha 03 (Todas),-19.86967940665683,-43.9723549563709,Parada Regular,Parada em frente ao CEU - Veterinária (Lado de Fora)
+P43,Av. Antônio Abrahão Caram (em frente ao Restaurante Farroupilha) (Ida),Linha 03 (Todas),-19.862973316654763,-43.96959700070347,Parada Regular,Parada em frente ao Restaurante Farroupilha
+P44,Unidade Administrativa II (Volta),Linha 03 (Todas),-19.862750703381952,-43.96736279706283,Parada Regular,Parada em frente à Unidade Administrativa II
+P45,Reitoria (Volta),Linha 03 (Todas),-19.86534055790254,-43.96384762039304,Parada Regular,Parada em frente à Reitoria
+P46,Rua Prof. Eduardo M. Guimarães - Reitoria (Volta),Linha 03 (Todas),-19.865614864852443,-43.96243719367546,Parada Regular,Parada em frente à Rua Prof. Eduardo M. Guimarães - Reitoria
+P47,Restaurante Universitário Setorial I (Entrada Escada),Linha 02 (Retorno na Área Militar) (Volta); Linha 04 (Retorno na Área Militar) (Volta),-19.869980968928637,-43.96033490875403,Parada Regular,Parada em frente ao Restaurante Universitário Setorial I (Entrada Escada)
+P48,Restaurante Universitário Setorial I - Portaria Área Militar,Linha 02 (Retorno na Área Militar) (Volta); Linha 03 (Retorno na Área Militar) (Ida); Linha 04 (Retorno na Área Militar) (Volta),-19.870083909625748,-43.95992714744056,Parada Regular,Parada em frente ao Restaurante Universitário Setorial I - Portaria Área Militar
+P49,BH-Tec (Ida),Linha 03 (Atendimento ao BH-Tec); Linha 04 (Atendimento ao BH-Tec),-19.88434212304126,-43.97543339398637,Parada Regular,Parada em frente ao BH-Tec

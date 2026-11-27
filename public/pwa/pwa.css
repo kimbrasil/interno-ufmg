@@ -1,0 +1,1837 @@
+/* ============================================================
+   VARIÁVEIS E RESET
+   ============================================================ */
+:root {
+	--primary: #003366;
+	--primary-dark: #002244;
+	--primary-light: #e0f2fe;
+	--bg: #f8fafc;
+	--surface: #ffffff;
+	--surface-alt: #f1f5f9;
+	--text: #0f172a;
+	--text-muted: #475569;
+	--border: #e2e8f0;
+	--danger: #dc2626;
+	--success: #16a34a;
+	--warning: #d97706;
+	--sidebar-width: 268px;
+	--header-height: 60px;
+	--radius-sm: 8px;
+	--radius-md: 12px;
+	--radius-lg: 16px;
+	--shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+	--shadow-md: 0 4px 14px rgba(15, 23, 42, 0.12);
+	--shadow-lg: 0 10px 30px rgba(15, 23, 42, 0.18);
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body {
+	height: 100%;
+	width: 100%;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+	background: var(--bg);
+	color: var(--text);
+	-webkit-font-smoothing: antialiased;
+	overflow: hidden;
+}
+
+button,
+input,
+select {
+	font-family: inherit;
+}
+
+[hidden] {
+	display: none !important;
+}
+
+/* ============================================================
+   ESTRUTURA PRINCIPAL (LAYOUT SHELL)
+   ============================================================ */
+.pwa-layout {
+	display: flex;
+	height: 100dvh;
+	width: 100%;
+	overflow: hidden;
+}
+
+/* Sidebar */
+.pwa-sidebar {
+	width: var(--sidebar-width);
+	background: var(--primary);
+	color: #ffffff;
+	display: flex;
+	flex-direction: column;
+	flex-shrink: 0;
+	z-index: 1000;
+	transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+	padding-top: env(safe-area-inset-top);
+	padding-bottom: env(safe-area-inset-bottom);
+}
+
+.pwa-brand {
+	padding: 20px 20px 16px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pwa-brand h1 {
+	font-size: 1.25rem;
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	color: #ffffff;
+}
+
+.pwa-brand-sub {
+	display: block;
+	font-size: 0.75rem;
+	color: #93c5fd;
+	font-weight: 600;
+	margin-top: 2px;
+}
+
+.pwa-menu {
+	flex: 1;
+	padding: 14px 12px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	overflow-y: auto;
+}
+
+.pwa-menu-item {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: 100%;
+	padding: 12px 14px;
+	border: none;
+	border-radius: var(--radius-md);
+	background: transparent;
+	color: rgba(255, 255, 255, 0.85);
+	font-size: 0.9375rem;
+	font-weight: 600;
+	text-align: left;
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.pwa-menu-item:hover {
+	background: rgba(255, 255, 255, 0.12);
+	color: #ffffff;
+}
+
+.pwa-menu-item.active {
+	background: #ffffff;
+	color: var(--primary);
+	box-shadow: var(--shadow-sm);
+}
+
+.pwa-sidebar-footer {
+	padding: 16px 20px;
+	border-top: 1px solid rgba(255, 255, 255, 0.12);
+	font-size: 0.75rem;
+	color: #cbd5e1;
+}
+
+.pwa-operacao-badge {
+	display: inline-block;
+	background: rgba(255, 255, 255, 0.14);
+	color: #ffffff;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.pwa-sidebar-tip {
+	line-height: 1.4;
+	opacity: 0.85;
+}
+
+/* Área principal */
+.pwa-main {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	height: 100dvh;
+	background: var(--bg);
+}
+
+/* Cabeçalho */
+.pwa-header {
+	height: var(--header-height);
+	background: var(--surface);
+	border-bottom: 1px solid var(--border);
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0 16px;
+	padding-top: env(safe-area-inset-top);
+	flex-shrink: 0;
+	z-index: 600;
+}
+
+.pwa-hamburger {
+	display: none;
+	width: 40px;
+	height: 40px;
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--border);
+	background: var(--surface);
+	color: var(--text);
+	font-size: 1.25rem;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	flex-shrink: 0;
+}
+
+.pwa-header-titles {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	flex: 1;
+}
+
+.pwa-header-titles h2 {
+	font-size: 1rem;
+	font-weight: 700;
+	color: var(--text);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.pwa-header-subtitle {
+	font-size: 0.75rem;
+	color: var(--text-muted);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.pwa-header-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.pwa-header-itinerario-btn {
+	padding: 7px 12px;
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--border);
+	background: var(--surface-alt);
+	color: var(--primary);
+	font-size: 0.8125rem;
+	font-weight: 700;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.pwa-header-itinerario-btn:hover {
+	background: var(--primary-light);
+}
+
+/* Conteúdo das views */
+.pwa-content {
+	flex: 1;
+	position: relative;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+
+.pwa-view {
+	flex: 1;
+	width: 100%;
+	height: 100%;
+	overflow-y: auto;
+	padding: 16px;
+	padding-bottom: calc(24px + env(safe-area-inset-bottom));
+}
+
+.pwa-view > div {
+	max-width: 920px;
+	margin: 0 auto;
+}
+
+/* ============================================================
+   VIEW PRINCIPAL: MAPA INTERATIVO FULL-BLEED + CONTROLES
+   ============================================================ */
+.pwa-view-mapa {
+	position: relative;
+	padding: 0 !important;
+	overflow: hidden;
+}
+
+.pwa-view-mapa > div {
+	max-width: none;
+}
+
+#view-mapa #pwa-mapa {
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+}
+
+/* Barra flutuante superior de linhas */
+.pwa-map-toolbar {
+	position: absolute;
+	top: 12px;
+	left: 12px;
+	right: 12px;
+	z-index: 500;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	pointer-events: none;
+}
+
+.pwa-map-pills,
+.pwa-map-subpills {
+	display: flex;
+	gap: 8px;
+	overflow-x: auto;
+	padding: 2px;
+	scrollbar-width: none;
+	pointer-events: auto;
+}
+
+.pwa-map-pills::-webkit-scrollbar,
+.pwa-map-subpills::-webkit-scrollbar {
+	display: none;
+}
+
+.pwa-map-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 14px;
+	border-radius: 999px;
+	border: 1px solid rgba(15, 23, 42, 0.12);
+	background: rgba(255, 255, 255, 0.96);
+	color: var(--text);
+	font-size: 0.8125rem;
+	font-weight: 700;
+	cursor: pointer;
+	white-space: nowrap;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+	transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.pwa-map-pill:hover {
+	transform: translateY(-1px);
+}
+
+.pwa-map-pill.active {
+	background: var(--pill-cor, var(--primary));
+	color: #ffffff;
+	border-color: transparent;
+}
+
+.pwa-map-pill-dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	border: 1.5px solid #ffffff;
+	flex-shrink: 0;
+}
+
+.pwa-map-subpill {
+	padding: 5px 12px;
+	border-radius: 999px;
+	border: 1px solid var(--border);
+	background: rgba(255, 255, 255, 0.95);
+	color: var(--text);
+	font-size: 0.75rem;
+	font-weight: 600;
+	cursor: pointer;
+	white-space: nowrap;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.pwa-map-subpill.active {
+	background: #0f172a;
+	color: #ffffff;
+	border-color: #0f172a;
+}
+
+/* Botões flutuantes laterais (FABs) */
+.pwa-map-fabs {
+	position: absolute;
+	right: 12px;
+	bottom: 124px;
+	z-index: 500;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.pwa-fab {
+	width: 44px;
+	height: 44px;
+	border-radius: var(--radius-md);
+	border: 1px solid rgba(15, 23, 42, 0.12);
+	background: var(--surface);
+	font-size: 1.15rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	box-shadow: 0 3px 12px rgba(0, 0, 0, 0.16);
+	transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.pwa-fab:hover {
+	transform: scale(1.04);
+}
+
+.pwa-fab.active {
+	background: var(--primary-light);
+	border-color: #0284c7;
+}
+
+.pwa-fab.loading {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+/* Ajuste do controle de zoom nativo do Leaflet para não colidir com o bottom sheet */
+#view-mapa .leaflet-bottom.leaflet-right {
+	bottom: 112px;
+	right: 64px;
+}
+
+/* Painel inferior (Bottom Sheet) */
+.pwa-map-sheet {
+	position: absolute;
+	left: 12px;
+	right: 12px;
+	bottom: max(12px, env(safe-area-inset-bottom));
+	z-index: 500;
+	background: rgba(255, 255, 255, 0.98);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-lg);
+	padding: 14px 16px;
+	max-width: 680px !important;
+	margin: 0 auto;
+	backdrop-filter: blur(8px);
+}
+
+.pwa-sheet-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.pwa-sheet-kicker {
+	display: block;
+	font-size: 0.72rem;
+	font-weight: 600;
+	color: var(--text-muted);
+	margin-bottom: 2px;
+}
+
+.pwa-sheet-title-wrap {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.pwa-sheet-title {
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: var(--text);
+	margin: 0;
+}
+
+.pwa-sheet-meta {
+	font-size: 0.78rem;
+	color: var(--text-muted);
+	margin-top: 3px;
+}
+
+.pwa-sheet-line-badge {
+	width: 40px;
+	height: 40px;
+	border-radius: 10px;
+	color: #ffffff;
+	font-weight: 800;
+	font-size: 1rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.pwa-sheet-info {
+	flex: 1;
+	min-width: 0;
+}
+
+.pwa-sheet-pill {
+	font-size: 0.68rem;
+	font-weight: 700;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: var(--surface-alt);
+	color: #334155;
+}
+
+.pwa-sheet-cta {
+	padding: 9px 14px;
+	border-radius: 10px;
+	border: none;
+	background: var(--primary);
+	color: #ffffff;
+	font-size: 0.8125rem;
+	font-weight: 600;
+	cursor: pointer;
+	white-space: nowrap;
+	flex-shrink: 0;
+}
+
+.pwa-sheet-cta:hover {
+	background: var(--primary-dark);
+}
+
+.pwa-sheet-close {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	border: 1px solid var(--border);
+	background: var(--surface-alt);
+	color: var(--text);
+	cursor: pointer;
+	font-weight: 700;
+	flex-shrink: 0;
+}
+
+.pwa-stop-lines-wrap {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 10px;
+}
+
+/* ============================================================
+   PREVISÃO DE PASSAGEM NA PARADA (Melhoria #1)
+   ============================================================ */
+
+.pwa-stop-line-chip {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 4px;
+	padding: 8px 12px;
+	min-width: 140px;
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--border);
+	background: var(--surface);
+	color: var(--text);
+	font-size: 0.75rem;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.pwa-stop-line-chip:hover {
+	border-color: var(--chip-cor, var(--primary));
+}
+
+.pwa-stop-line-chip.inactive {
+	opacity: 0.55;
+}
+
+.pwa-stop-line-num {
+	color: #ffffff;
+	padding: 2px 6px;
+	border-radius: 5px;
+	font-weight: 800;
+	font-size: 0.7rem;
+}
+
+.pwa-stop-next-arrivals {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-top: 4px;
+	padding-top: 4px;
+	border-top: 1px solid rgba(0,0,0,0.08);
+	width: 100%;
+}
+
+.pwa-arrival-time {
+	display: inline-flex;
+	align-items: center;
+	padding: 2px 8px;
+	background: var(--primary-light, #e8f0fe);
+	color: var(--primary, #003366);
+	border-radius: 12px;
+	font-size: 0.6875rem;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+	animation: fadeInScale 0.3s ease;
+}
+
+.pwa-arrival-time.urgent {
+	background: #fef3c7;
+	color: #b45309;
+	animation: pulseGentle 2s ease-in-out infinite;
+}
+
+.pwa-arrival-time.departing {
+	background: #dcfce7;
+	color: #166534;
+	animation: pulseGentle 1s ease-in-out infinite;
+}
+
+.pwa-arrival-more {
+	display: inline-flex;
+	align-items: center;
+	padding: 2px 8px;
+	background: var(--surface);
+	color: var(--text-muted);
+	border-radius: 12px;
+	font-size: 0.6875rem;
+	font-weight: 500;
+}
+
+.pwa-arrival-none {
+	display: inline-flex;
+	align-items: center;
+	padding: 2px 8px;
+	background: var(--surface);
+	color: var(--text-muted);
+	border-radius: 12px;
+	font-size: 0.6875rem;
+	font-style: italic;
+}
+
+@keyframes fadeInScale {
+	from { opacity: 0; transform: scale(0.9); }
+	to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulseGentle {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0.7; }
+}
+
+/* Responsivo para previsão de passagem */
+@media (max-width: 480px) {
+	.pwa-stop-line-chip {
+		min-width: 120px;
+		padding: 6px 10px;
+	}
+	
+	.pwa-arrival-time {
+		font-size: 0.625rem;
+		padding: 2px 6px;
+	}
+	
+	.pwa-arrival-more {
+		font-size: 0.625rem;
+	}
+}
+/* Popups Leaflet customizados */
+.pwa-popup .leaflet-popup-content-wrapper {
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-md);
+}
+
+.pwa-popup-box {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 0.8125rem;
+	color: #0f172a;
+}
+
+.pwa-popup-step {
+	display: inline-block;
+	align-self: flex-start;
+	color: #ffffff;
+	font-size: 0.65rem;
+	font-weight: 700;
+	padding: 2px 7px;
+	border-radius: 6px;
+}
+
+/* ============================================================
+   CARDS GENÉRICOS E BOTÕES COMPARTILHADOS
+   ============================================================ */
+.pwa-card {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-lg);
+	padding: 20px;
+	box-shadow: var(--shadow-sm);
+}
+
+.pwa-placeholder {
+	color: var(--text-muted);
+	text-align: center;
+	padding: 20px 0;
+}
+
+.pwa-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 11px 18px;
+	border-radius: 10px;
+	border: 1px solid var(--border);
+	background: var(--surface);
+	color: var(--text);
+	font-size: 0.875rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.15s ease;
+}
+
+.pwa-btn-primary {
+	background: var(--primary);
+	color: #ffffff;
+	border-color: var(--primary);
+}
+
+.pwa-btn-primary:hover {
+	background: var(--primary-dark);
+}
+
+.pwa-btn-sm {
+	padding: 6px 10px;
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--border);
+	background: var(--surface);
+	color: var(--text);
+	font-size: 0.75rem;
+	font-weight: 600;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.pwa-btn-sm.pwa-btn-map {
+	background: #f0f5ff;
+	border-color: #bfdbfe;
+	color: var(--primary);
+}
+
+/* ============================================================
+   VIEW: PRÓXIMOS ÔNIBUS
+   ============================================================ */
+.pwa-proximos-header {
+	margin-bottom: 14px;
+}
+
+.pwa-proximos-dia {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 8px;
+	background: var(--surface);
+	padding: 12px 16px;
+	border-radius: var(--radius-md);
+	border: 1px solid var(--border);
+}
+
+.pwa-proximos-dia-label {
+	font-weight: 700;
+	font-size: 0.9375rem;
+	color: var(--primary);
+}
+
+.pwa-proximos-atualizado {
+	font-size: 0.75rem;
+	color: var(--text-muted);
+}
+
+.pwa-proximos-list {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.pwa-proximos-linha {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-left: 5px solid var(--linha-cor, var(--primary));
+	border-radius: var(--radius-md);
+	padding: 14px 16px;
+	box-shadow: var(--shadow-sm);
+}
+
+.pwa-proximos-linha-header {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 12px;
+}
+
+.pwa-proximos-linha-numero {
+	color: #ffffff;
+	font-weight: 800;
+	font-size: 0.875rem;
+	padding: 4px 10px;
+	border-radius: var(--radius-sm);
+	flex-shrink: 0;
+}
+
+.pwa-proximos-linha-nome {
+	flex: 1;
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: var(--text);
+	min-width: 0;
+}
+
+.pwa-proximos-partidas {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.pwa-proximos-partida {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	padding: 9px 12px;
+	border-radius: var(--radius-sm);
+	background: var(--surface-alt);
+	font-size: 0.875rem;
+}
+
+.pwa-proximos-partida.proxima {
+	background: #eff6ff;
+	border: 1px solid #bfdbfe;
+}
+
+.pwa-proximos-partida.urgente {
+	background: #fef2f2;
+	border: 1px solid #fecaca;
+}
+
+.pwa-proximos-hora {
+	font-weight: 800;
+	font-size: 1rem;
+	color: var(--text);
+	font-variant-numeric: tabular-nums;
+}
+
+.pwa-proximos-tempo {
+	font-weight: 600;
+	color: var(--primary);
+	flex: 1;
+}
+
+.pwa-proximos-tempo.urgente {
+	color: var(--danger);
+	font-weight: 700;
+}
+
+.pwa-proximos-badge {
+	font-size: 0.72rem;
+	font-weight: 600;
+	padding: 3px 8px;
+	border-radius: 999px;
+	background: var(--surface);
+	color: var(--text-muted);
+	border: 1px solid var(--border);
+}
+
+.pwa-proximos-ver-mais {
+	margin-top: 4px;
+	padding: 8px;
+	border: 1px dashed var(--border);
+	border-radius: var(--radius-sm);
+	background: transparent;
+	color: var(--primary);
+	font-size: 0.8125rem;
+	font-weight: 600;
+	cursor: pointer;
+	text-align: center;
+}
+
+.pwa-proximos-ver-mais:hover {
+	background: var(--surface-alt);
+}
+
+/* ============================================================
+   VIEW: LINHAS E HORÁRIOS
+   ============================================================ */
+.pwa-linhas-header {
+	margin-bottom: 16px;
+}
+
+.pwa-categoria-selector {
+	display: flex;
+	gap: 8px;
+	overflow-x: auto;
+	padding-bottom: 4px;
+	scrollbar-width: none;
+}
+
+.pwa-categoria-selector::-webkit-scrollbar {
+	display: none;
+}
+
+.pwa-categoria-btn {
+	padding: 9px 14px;
+	border-radius: 999px;
+	border: 1px solid var(--border);
+	background: var(--surface);
+	color: var(--text);
+	font-size: 0.8125rem;
+	font-weight: 600;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: all 0.15s ease;
+}
+
+.pwa-categoria-btn.active {
+	background: var(--primary);
+	color: #ffffff;
+	border-color: var(--primary);
+}
+
+.pwa-categoria-btn:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+
+.pwa-linhas-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.pwa-linha-card {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-left: 5px solid var(--linha-cor, var(--primary));
+	border-radius: var(--radius-md);
+	padding: 14px 16px;
+	box-shadow: var(--shadow-sm);
+}
+
+.pwa-linha-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.pwa-linha-numero {
+	color: #ffffff;
+	font-weight: 800;
+	font-size: 0.9375rem;
+	padding: 6px 11px;
+	border-radius: 10px;
+	flex-shrink: 0;
+}
+
+.pwa-linha-info {
+	flex: 1;
+	min-width: 0;
+}
+
+.pwa-linha-nome {
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: var(--text);
+}
+
+.pwa-linha-variantes {
+	display: block;
+	font-size: 0.78rem;
+	color: var(--text-muted);
+	margin-top: 2px;
+}
+
+.pwa-linha-card-actions {
+	display: flex;
+	gap: 6px;
+	flex-shrink: 0;
+}
+
+.pwa-linha-variantes-list {
+	margin-top: 12px;
+	padding-top: 10px;
+	border-top: 1px solid var(--border);
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.pwa-variante-btn {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	width: 100%;
+	padding: 8px 12px;
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--border);
+	background: var(--surface-alt);
+	color: var(--text);
+	font-size: 0.8125rem;
+	cursor: pointer;
+	text-align: left;
+}
+
+.pwa-variante-btn:hover {
+	border-color: var(--linha-cor, var(--primary));
+}
+
+.pwa-variante-badge {
+	font-weight: 600;
+}
+
+.pwa-variante-horarios {
+	font-size: 0.75rem;
+	color: var(--primary);
+	font-weight: 600;
+}
+
+/* ============================================================
+   VIEW: ITINERÁRIO DETALHADO (TIMELINE VERTICAL)
+   ============================================================ */
+.pwa-itinerario-header {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-top: 4px solid var(--linha-cor, var(--primary));
+	border-radius: var(--radius-md);
+	padding: 14px 16px;
+	margin-bottom: 16px;
+	box-shadow: var(--shadow-sm);
+}
+
+.pwa-itinerario-controls {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 10px;
+	flex-wrap: wrap;
+}
+
+.pwa-select,
+.pwa-search-input {
+	padding: 9px 12px;
+	border-radius: 10px;
+	border: 1px solid var(--border);
+	background: var(--surface-alt);
+	font-size: 0.875rem;
+	color: var(--text);
+	flex: 1;
+	min-width: 180px;
+}
+
+.pwa-itinerario-meta {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	font-size: 0.8125rem;
+	color: var(--text-muted);
+}
+
+.pwa-itinerario-dia,
+.pwa-itinerario-badge {
+	background: var(--surface-alt);
+	padding: 3px 9px;
+	border-radius: 999px;
+	font-weight: 600;
+	color: var(--text);
+}
+
+#pwa-itin-view-map {
+	margin-left: auto;
+}
+
+.pwa-itinerario-list {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	padding: 12px 16px;
+	box-shadow: var(--shadow-sm);
+}
+
+.pwa-parada {
+	display: flex;
+	align-items: stretch;
+	gap: 12px;
+	min-height: 54px;
+}
+
+.pwa-parada-marcador {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 28px;
+	flex-shrink: 0;
+}
+
+.pwa-parada-numero {
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	background: var(--primary);
+	color: #ffffff;
+	font-size: 0.75rem;
+	font-weight: 700;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	z-index: 1;
+}
+
+.pwa-parada.inicio .pwa-parada-numero {
+	background: var(--success);
+}
+
+.pwa-parada.fim .pwa-parada-numero {
+	background: var(--danger);
+}
+
+.pwa-parada-linha-vertical {
+	width: 3px;
+	flex: 1;
+	background: var(--border);
+	margin: 2px 0;
+}
+
+.pwa-parada.fim .pwa-parada-linha-vertical {
+	display: none;
+}
+
+.pwa-parada-conteudo {
+	flex: 1;
+	padding-bottom: 14px;
+	min-width: 0;
+}
+
+.pwa-parada-nome {
+	font-size: 0.9rem;
+	font-weight: 600;
+	color: var(--text);
+	line-height: 1.35;
+}
+
+.pwa-parada-tempos {
+	margin-top: 3px;
+}
+
+.pwa-parada-tempo {
+	display: inline-block;
+	font-size: 0.72rem;
+	font-weight: 600;
+	color: var(--text-muted);
+	background: var(--surface-alt);
+	padding: 2px 8px;
+	border-radius: 6px;
+}
+
+.pwa-parada-tempo.inicio {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.pwa-parada-mapa-btn {
+	align-self: flex-start;
+	width: 34px;
+	height: 34px;
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--border);
+	background: var(--surface-alt);
+	cursor: pointer;
+	flex-shrink: 0;
+}
+
+.pwa-parada-mapa-btn:hover {
+	background: var(--primary-light);
+}
+
+/* ============================================================
+   MODAL DE GRADE COMPLETA DE HORÁRIOS
+   ============================================================ */
+.pwa-modal-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(15, 23, 42, 0.6);
+	z-index: 1200;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+	backdrop-filter: blur(4px);
+}
+
+.pwa-horarios-modal {
+	width: 100%;
+	max-width: 560px;
+	max-height: 85dvh;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.pwa-horarios-dia {
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--text-muted);
+}
+
+.pwa-horarios-rota h4 {
+	font-size: 0.875rem;
+	color: var(--primary);
+	margin-bottom: 8px;
+}
+
+.pwa-horarios-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.pwa-horario-chip {
+	padding: 6px 10px;
+	border-radius: var(--radius-sm);
+	background: var(--surface-alt);
+	border: 1px solid var(--border);
+	font-size: 0.8125rem;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.pwa-horario-chip.next-highlight {
+	background: var(--primary);
+	color: #ffffff;
+	border-color: var(--primary);
+	font-weight: 800;
+}
+
+/* ============================================================
+   ELEMENTOS PWA (INSTALAÇÃO, STATUS REDE, TOAST, SPLASH)
+   ============================================================ */
+.pwa-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(15, 23, 42, 0.5);
+	z-index: 900;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.pwa-overlay.visible {
+	opacity: 1;
+	visibility: visible;
+}
+
+.pwa-install-btn {
+	position: fixed;
+	top: 12px;
+	right: 12px;
+	z-index: 1100;
+	background: var(--primary);
+	color: #ffffff;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	padding: 8px 14px;
+	border-radius: 999px;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	cursor: pointer;
+	box-shadow: var(--shadow-md);
+	align-items: center;
+	gap: 6px;
+}
+
+.pwa-online-indicator {
+	position: fixed;
+	top: 66px;
+	right: 12px;
+	z-index: 490;
+	padding: 3px 9px;
+	border-radius: 999px;
+	font-size: 0.6875rem;
+	font-weight: 700;
+	pointer-events: none;
+	opacity: 0;
+	transition: opacity 0.25s ease;
+}
+
+body.pwa-offline .pwa-online-indicator.offline {
+	opacity: 1;
+	background: var(--danger);
+	color: #ffffff;
+}
+
+.pwa-update-toast {
+	position: fixed;
+	bottom: 20px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 1300;
+	background: #0f172a;
+	color: #ffffff;
+	padding: 12px 16px;
+	border-radius: var(--radius-md);
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 0.8125rem;
+	box-shadow: var(--shadow-lg);
+}
+
+.pwa-update-toast button {
+	padding: 5px 10px;
+	border-radius: 6px;
+	border: none;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.pwa-update-toast button:first-of-type {
+	background: #38bdf8;
+	color: #0f172a;
+}
+
+.pwa-update-toast button:last-of-type {
+	background: transparent;
+	color: #94a3b8;
+}
+
+/* Splash Screen */
+.pwa-splash {
+	position: fixed;
+	inset: 0;
+	background: var(--primary);
+	color: #ffffff;
+	z-index: 9999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+.pwa-splash.hidden {
+	opacity: 0;
+	visibility: hidden;
+}
+
+.pwa-splash-content {
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+}
+
+.pwa-splash-content h1 {
+	font-size: 1.5rem;
+	font-weight: 800;
+}
+
+.pwa-splash-content p {
+	font-size: 0.875rem;
+	color: #cbd5e1;
+}
+
+.pwa-splash-spinner {
+	width: 28px;
+	height: 28px;
+	border: 3px solid rgba(255, 255, 255, 0.25);
+	border-top-color: #ffffff;
+	border-radius: 50%;
+	animation: pwaSpin 0.8s linear infinite;
+	margin-top: 8px;
+}
+
+@keyframes pwaSpin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* ============================================================
+   RESPONSIVIDADE (MOBILE / TABLET)
+   ============================================================ */
+@media (max-width: 899px) {
+	.pwa-hamburger {
+		display: flex;
+	}
+
+	.pwa-sidebar {
+		position: fixed;
+		top: 0;
+		left: 0;
+		bottom: 0;
+		transform: translateX(-100%);
+	}
+
+	.pwa-sidebar.open {
+		transform: translateX(0);
+	}
+
+	.pwa-linha-header {
+		flex-wrap: wrap;
+	}
+
+	.pwa-linha-card-actions {
+		width: 100%;
+		justify-content: flex-end;
+		margin-top: 6px;
+	}
+}
+
+/* ============================================================
+   MODO ESCURO E ALTO CONTRASTE
+   ============================================================ */
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bg: #0b1120;
+		--surface: #1e293b;
+		--surface-alt: #0f172a;
+		--text: #f8fafc;
+		--text-muted: #94a3b8;
+		--border: #334155;
+		--primary: #38bdf8;
+		--primary-dark: #0284c7;
+		--primary-light: rgba(56, 189, 248, 0.16);
+	}
+
+	.pwa-sidebar {
+		background: #0f172a;
+		border-right: 1px solid var(--border);
+	}
+
+	.pwa-menu-item.active {
+		background: #38bdf8;
+		color: #0f172a;
+	}
+
+	.pwa-btn-primary,
+	.pwa-sheet-cta,
+	.pwa-categoria-btn.active {
+		color: #0f172a;
+	}
+
+	.pwa-map-pill,
+	.pwa-map-subpill,
+	.pwa-map-sheet {
+		background: rgba(30, 41, 59, 0.96);
+		color: var(--text);
+	}
+
+	.pwa-proximos-partida.proxima {
+		background: rgba(56, 189, 248, 0.12);
+		border-color: rgba(56, 189, 248, 0.35);
+	}
+
+	.pwa-proximos-partida.urgente {
+		background: rgba(239, 68, 68, 0.14);
+		border-color: rgba(239, 68, 68, 0.4);
+	}
+
+	.pwa-splash {
+		background: #0f172a;
+	}
+}
+
+@media (prefers-contrast: more) {
+	:root {
+		--border: #000000;
+	}
+
+	.pwa-card,
+	.pwa-linha-card,
+	.pwa-proximos-linha,
+	.pwa-map-sheet,
+	.pwa-map-pill,
+	.pwa-fab {
+		border-width: 2px;
+	}
+}
+
+/* ============================================================
+   FAVORITOS (Melhoria #3)
+   ============================================================ */
+
+.pwa-sheet-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.pwa-sheet-fav {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border: none;
+	background: transparent;
+	color: var(--text-muted);
+	font-size: 1.25rem;
+	border-radius: 50%;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.pwa-sheet-fav:hover {
+	background: var(--surface-hover);
+	color: #f59e0b;
+	transform: scale(1.1);
+}
+
+.pwa-sheet-fav.active {
+	color: #f59e0b;
+}
+
+.pwa-sheet-fav:focus-visible {
+	outline: 2px solid var(--primary);
+	outline-offset: 2px;
+}
+
+/* Favoritos na toolbar do mapa */
+.pwa-map-pill-fav {
+	position: relative;
+}
+
+.pwa-map-pill-fav.active {
+	background: var(--primary-light);
+	color: var(--primary);
+}
+
+.pwa-map-pill.fav .pwa-pill-star {
+	margin-left: 4px;
+	font-size: 0.75rem;
+	animation: popIn 0.3s ease;
+}
+
+@keyframes popIn {
+	from { transform: scale(0); opacity: 0; }
+	to { transform: scale(1); opacity: 1; }
+}
+
+/* Favoritos na view de linhas */
+.pwa-linha-card.fav {
+	border-color: #f59e0b;
+}
+
+.pwa-linha-card.fav::before {
+	content: "★";
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	font-size: 0.75rem;
+	color: #f59e0b;
+	z-index: 1;
+}
+
+/* Responsivo para favoritos */
+@media (max-width: 480px) {
+	.pwa-sheet-fav {
+		width: 32px;
+		height: 32px;
+		font-size: 1.125rem;
+	}
+	
+	.pwa-map-pill-fav {
+		padding: 6px 10px;
+		font-size: 0.75rem;
+	}
+}
+
+/* Botão de favorito nos cards de linha */
+.pwa-btn-fav {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border: none;
+	background: transparent;
+	color: var(--text-muted);
+	font-size: 1rem;
+	border-radius: 50%;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.pwa-btn-fav:hover {
+	background: var(--surface-hover);
+	color: #f59e0b;
+	transform: scale(1.1);
+}
+
+.pwa-btn-fav.active {
+	color: #f59e0b;
+}
+
+.pwa-btn-fav:focus-visible {
+	outline: 2px solid var(--primary);
+	outline-offset: 2px;
+}
+
+/* Responsivo para botão favorito */
+@media (max-width: 480px) {
+	.pwa-btn-fav {
+		width: 28px;
+		height: 28px;
+		font-size: 0.875rem;
+	}
+}
+
+/* ============================================================
+   PLANEJADOR ORIGEM → DESTINO (Melhoria #2)
+   ============================================================ */
+
+.pwa-planner-modal {
+	max-width: 90vw;
+	width: 100%;
+	max-height: 90vh;
+	overflow: auto;
+}
+
+.pwa-planner-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 16px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--border);
+}
+
+.pwa-planner-header h3 {
+	margin: 0;
+	font-size: 1.125rem;
+	font-weight: 700;
+}
+
+.pwa-planner-close {
+	width: 36px;
+	height: 36px;
+	border: none;
+	background: transparent;
+	color: var(--text-muted);
+	font-size: 1.25rem;
+	border-radius: 50%;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.pwa-planner-close:hover {
+	background: var(--surface-hover);
+	color: var(--text);
+}
+
+.pwa-planner-body {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.pwa-planner-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.pwa-planner-field label {
+	font-size: 0.8125rem;
+	font-weight: 600;
+	color: var(--text);
+}
+
+.pwa-planner-field select {
+	padding: 10px 12px;
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	background: var(--surface);
+	color: var(--text);
+	font-size: 0.875rem;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.pwa-planner-field select:focus {
+	outline: none;
+	border-color: var(--primary);
+	box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.pwa-planner-field select:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.pwa-planner-results {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid var(--border);
+}
+
+.pwa-planner-results h4 {
+	margin: 0 0 12px;
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: var(--text);
+}
+
+.pwa-planner-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	max-height: 40vh;
+	overflow: auto;
+}
+
+.pwa-planner-item {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-lg);
+	padding: 16px;
+	transition: all 0.2s ease;
+}
+
+.pwa-planner-item:hover {
+	border-color: var(--linha-cor, var(--primary));
+	box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.pwa-planner-item-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 8px;
+	flex-wrap: wrap;
+}
+
+.pwa-planner-line-num {
+	flex-shrink: 0;
+	width: 36px;
+	height: 36px;
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: 800;
+	font-size: 0.875rem;
+	color: #fff;
+	box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+.pwa-planner-line-name {
+	flex: 1;
+	font-weight: 600;
+	font-size: 0.9375rem;
+	color: var(--text);
+}
+
+.pwa-planner-badge {
+	font-size: 0.6875rem;
+	font-weight: 600;
+	color: var(--primary);
+	background: var(--primary-light);
+	padding: 2px 8px;
+	border-radius: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+}
+
+.pwa-planner-item-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-bottom: 12px;
+	font-size: 0.8125rem;
+	color: var(--text-muted);
+}
+
+.pwa-planner-item .pwa-btn {
+	width: 100%;
+}
+
+.pwa-planner-empty {
+	text-align: center;
+	padding: 32px 16px;
+	color: var(--text-muted);
+	font-size: 0.875rem;
+}
+
+/* Responsivo para planejador */
+@media (max-width: 480px) {
+	.pwa-planner-card {
+		max-width: 100vw;
+		max-height: 100vh;
+		border-radius: 0;
+	}
+	
+	.pwa-planner-field select {
+		padding: 12px;
+		font-size: 1rem; /* Prevent zoom on iOS */
+	}
+}
+
+/* ============================================================
+   NOTIFICAÇÕES DE EMBARQUE (Melhoria #6)
+   ============================================================ */
+
+.pwa-notify-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	border: none;
+	background: transparent;
+	color: var(--text-muted);
+	font-size: 0.875rem;
+	border-radius: 50%;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	margin-left: 8px;
+	flex-shrink: 0;
+}
+
+.pwa-notify-btn:hover {
+	background: var(--surface-hover);
+	color: #f59e0b;
+	transform: scale(1.1);
+}
+
+.pwa-notify-btn.active {
+	color: #f59e0b;
+	background: #fef3c7;
+}
+
+.pwa-notify-btn:focus-visible {
+	outline: 2px solid var(--primary);
+	outline-offset: 2px;
+}
+
+/* Responsivo para botão de notificação */
+@media (max-width: 480px) {
+	.pwa-notify-btn {
+		width: 24px;
+		height: 24px;
+		font-size: 0.75rem;
+	}
+}

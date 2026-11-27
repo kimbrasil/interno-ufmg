@@ -1,0 +1,348 @@
+﻿idRota,categoriaDia,nomeLinha,sublinha,ordemParada,idParada,tempoDoAnteriorMinutos
+DU10,diasUteis,Linha 01,,1,P01,0
+DU10,diasUteis,Linha 01,,2,P02,1
+DU10,diasUteis,Linha 01,,3,P03,1
+DU10,diasUteis,Linha 01,,4,P04,1
+DU10,diasUteis,Linha 01,,5,P05,1
+DU10,diasUteis,Linha 01,,6,P06,1
+DU10,diasUteis,Linha 01,,7,P07,1
+DU10,diasUteis,Linha 01,,8,P08,3
+DU10,diasUteis,Linha 01,,9,P09,1
+DU10,diasUteis,Linha 01,,10,P10,1
+DU10,diasUteis,Linha 01,,11,P11,1
+DU10,diasUteis,Linha 01,,12,P12,3
+DU10,diasUteis,Linha 01,,13,P13,2
+DU10,diasUteis,Linha 01,,14,P14,1
+DU10,diasUteis,Linha 01,,15,P15,1
+DU10,diasUteis,Linha 01,,16,P16,1
+DU10,diasUteis,Linha 01,,17,P17,1
+DU10,diasUteis,Linha 01,,18,P18,1
+DU10,diasUteis,Linha 01,,19,P19,1
+DU10,diasUteis,Linha 01,,20,P20,1
+DU10,diasUteis,Linha 01,,21,P21,1
+DU10,diasUteis,Linha 01,,22,P22,1
+DU10,diasUteis,Linha 01,,23,P23,1
+DU10,diasUteis,Linha 01,,24,P34,2
+DU10,diasUteis,Linha 01,,25,P30,1
+DU10,diasUteis,Linha 01,,26,P28,1
+DU10,diasUteis,Linha 01,,27,P29,1
+DU20,diasUteis,Linha 02,,1,P01,0
+DU20,diasUteis,Linha 02,,2,P02,1
+DU20,diasUteis,Linha 02,,3,P03,1
+DU20,diasUteis,Linha 02,,4,P04,1
+DU20,diasUteis,Linha 02,,5,P05,1
+DU20,diasUteis,Linha 02,,6,P06,1
+DU20,diasUteis,Linha 02,,7,P07,1
+DU20,diasUteis,Linha 02,,8,P08,3
+DU20,diasUteis,Linha 02,,9,P09,1
+DU20,diasUteis,Linha 02,,10,P10,1
+DU20,diasUteis,Linha 02,,11,P11,1
+DU20,diasUteis,Linha 02,,12,P12,4
+DU20,diasUteis,Linha 02,,13,P13,2
+DU20,diasUteis,Linha 02,,14,P14,1
+DU20,diasUteis,Linha 02,,15,P15,1
+DU20,diasUteis,Linha 02,,16,P16,1
+DU20,diasUteis,Linha 02,,17,P17,1
+DU20,diasUteis,Linha 02,,18,P18,1
+DU20,diasUteis,Linha 02,,19,P19,1
+DU20,diasUteis,Linha 02,,20,P20,1
+DU20,diasUteis,Linha 02,,21,P21,1
+DU20,diasUteis,Linha 02,,22,P22,1
+DU20,diasUteis,Linha 02,,23,P23,1
+DU20,diasUteis,Linha 02,,24,P24,1
+DU20,diasUteis,Linha 02,,25,P25,2
+DU20,diasUteis,Linha 02,,26,P26,2
+DU20,diasUteis,Linha 02,,27,P27,1
+DU20,diasUteis,Linha 02,,28,P28,1
+DU20,diasUteis,Linha 02,,29,P29,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,1,P01,0
+DU21,diasUteis,Linha 02,Retorno na Área Militar,2,P02,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,3,P03,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,4,P04,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,5,P05,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,6,P06,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,7,P07,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,8,P08,3
+DU21,diasUteis,Linha 02,Retorno na Área Militar,9,P09,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,10,P10,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,11,P11,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,12,P12,4
+DU21,diasUteis,Linha 02,Retorno na Área Militar,13,P13,2
+DU21,diasUteis,Linha 02,Retorno na Área Militar,14,P14,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,15,P15,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,16,P16,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,17,P17,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,18,P18,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,19,P19,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,20,P20,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,21,P21,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,22,P22,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,23,P23,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,24,P24,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,25,P47,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,26,P48,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,27,P25,2
+DU21,diasUteis,Linha 02,Retorno na Área Militar,28,P26,2
+DU21,diasUteis,Linha 02,Retorno na Área Militar,29,P27,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,30,P28,1
+DU21,diasUteis,Linha 02,Retorno na Área Militar,31,P29,1
+DU30,diasUteis,Linha 03,,1,P01,0
+DU30,diasUteis,Linha 03,,2,P02,1
+DU30,diasUteis,Linha 03,,3,P31,1
+DU30,diasUteis,Linha 03,,4,P32,1
+DU30,diasUteis,Linha 03,,5,P33,1
+DU30,diasUteis,Linha 03,,6,P34,1
+DU30,diasUteis,Linha 03,,7,P05,1
+DU30,diasUteis,Linha 03,,8,P35,1
+DU30,diasUteis,Linha 03,,9,P36,1
+DU30,diasUteis,Linha 03,,10,P37,1
+DU30,diasUteis,Linha 03,,11,P38,1
+DU30,diasUteis,Linha 03,,12,P39,1
+DU30,diasUteis,Linha 03,,13,P40,1
+DU30,diasUteis,Linha 03,,14,P41,3
+DU30,diasUteis,Linha 03,,15,P42,2
+DU30,diasUteis,Linha 03,,16,P43,1
+DU30,diasUteis,Linha 03,,17,P44,1
+DU30,diasUteis,Linha 03,,18,P06,1
+DU30,diasUteis,Linha 03,,19,P45,1
+DU30,diasUteis,Linha 03,,20,P46,1
+DU30,diasUteis,Linha 03,,21,P30,1
+DU30,diasUteis,Linha 03,,22,P28,1
+DU30,diasUteis,Linha 03,,23,P29,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,1,P01,0
+DU31,diasUteis,Linha 03,Retorno na Área Militar,2,P02,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,3,P31,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,4,P32,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,5,P33,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,6,P47,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,7,P48,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,8,P34,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,9,P05,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,10,P35,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,11,P36,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,12,P37,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,13,P38,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,14,P39,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,15,P40,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,16,P41,3
+DU31,diasUteis,Linha 03,Retorno na Área Militar,17,P42,2
+DU31,diasUteis,Linha 03,Retorno na Área Militar,18,P43,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,19,P44,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,20,P06,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,21,P45,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,22,P46,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,23,P30,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,24,P28,1
+DU31,diasUteis,Linha 03,Retorno na Área Militar,25,P29,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,1,P01,0
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,2,P02,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,3,P31,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,4,P32,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,5,P33,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,6,P34,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,7,P05,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,8,P35,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,9,P36,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,10,P37,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,11,P38,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,12,P39,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,13,P40,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,14,P49,9
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,15,P41,3
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,16,P42,2
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,17,P43,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,18,P44,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,19,P06,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,20,P45,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,21,P46,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,22,P30,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,23,P28,1
+DU32,diasUteis,Linha 03,Atendimento ao BH-Tec,24,P29,1
+DU40,diasUteis,Linha 04,,1,P01,0
+DU40,diasUteis,Linha 04,,2,P02,1
+DU40,diasUteis,Linha 04,,3,P31,1
+DU40,diasUteis,Linha 04,,4,P32,1
+DU40,diasUteis,Linha 04,,5,P33,1
+DU40,diasUteis,Linha 04,,6,P34,1
+DU40,diasUteis,Linha 04,,7,P05,1
+DU40,diasUteis,Linha 04,,8,P35,1
+DU40,diasUteis,Linha 04,,9,P36,1
+DU40,diasUteis,Linha 04,,10,P37,1
+DU40,diasUteis,Linha 04,,11,P38,1
+DU40,diasUteis,Linha 04,,12,P39,1
+DU40,diasUteis,Linha 04,,13,P40,1
+DU40,diasUteis,Linha 04,,14,P13,3
+DU40,diasUteis,Linha 04,,15,P14,2
+DU40,diasUteis,Linha 04,,16,P15,1
+DU40,diasUteis,Linha 04,,17,P16,1
+DU40,diasUteis,Linha 04,,18,P17,1
+DU40,diasUteis,Linha 04,,19,P23,1
+DU40,diasUteis,Linha 04,,20,P24,1
+DU40,diasUteis,Linha 04,,21,P25,1
+DU40,diasUteis,Linha 04,,22,P26,1
+DU40,diasUteis,Linha 04,,23,P27,1
+DU40,diasUteis,Linha 04,,24,P28,1
+DU40,diasUteis,Linha 04,,25,P29,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,1,P01,0
+DU41,diasUteis,Linha 04,Retorno na Área Militar,2,P02,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,3,P31,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,4,P32,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,5,P33,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,6,P47,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,7,P48,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,8,P34,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,9,P05,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,10,P35,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,11,P36,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,12,P37,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,13,P38,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,14,P39,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,15,P40,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,16,P13,3
+DU41,diasUteis,Linha 04,Retorno na Área Militar,17,P14,2
+DU41,diasUteis,Linha 04,Retorno na Área Militar,18,P15,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,19,P16,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,20,P17,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,21,P23,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,22,P24,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,23,P47,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,24,P48,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,25,P25,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,26,P26,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,27,P27,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,28,P28,1
+DU41,diasUteis,Linha 04,Retorno na Área Militar,29,P29,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,1,P01,0
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,2,P02,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,3,P31,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,4,P32,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,5,P33,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,6,P47,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,7,P48,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,8,P34,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,9,P05,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,10,P35,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,11,P36,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,12,P37,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,13,P38,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,14,P39,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,15,P40,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,16,P12,3
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,17,P13,2
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,18,P14,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,19,P15,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,20,P16,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,21,P17,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,22,P23,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,23,P24,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,24,P47,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,25,P48,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,26,P25,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,27,P26,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,28,P27,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,29,P28,1
+DU42,diasUteis,Linha 04,Atendimento ao Ponto McDonald's,30,P29,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,1,P01,0
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,2,P02,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,3,P31,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,4,P32,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,5,P33,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,6,P47,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,7,P48,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,8,P34,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,9,P05,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,10,P35,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,11,P36,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,12,P37,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,13,P38,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,14,P39,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,15,P40,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,16,P12,3
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,17,P49,2
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,18,P13,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,19,P14,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,20,P15,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,21,P16,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,22,P17,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,23,P23,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,24,P24,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,25,P25,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,26,P26,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,27,P27,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,28,P28,1
+DU43,diasUteis,Linha 04,Atendimento ao BH-Tec e McDonald's,29,P29,1
+SA50,sabado,Linha 03,Sábado,1,P01,0
+SA50,sabado,Linha 03,Sábado,2,P02,1
+SA50,sabado,Linha 03,Sábado,3,P31,1
+SA50,sabado,Linha 03,Sábado,4,P32,1
+SA50,sabado,Linha 03,Sábado,5,P33,1
+SA50,sabado,Linha 03,Sábado,6,P34,1
+SA50,sabado,Linha 03,Sábado,7,P05,1
+SA50,sabado,Linha 03,Sábado,8,P35,1
+SA50,sabado,Linha 03,Sábado,9,P36,1
+SA50,sabado,Linha 03,Sábado,10,P37,1
+SA50,sabado,Linha 03,Sábado,11,P38,1
+SA50,sabado,Linha 03,Sábado,12,P39,1
+SA50,sabado,Linha 03,Sábado,13,P40,1
+SA50,sabado,Linha 03,Sábado,14,P41,1
+SA50,sabado,Linha 03,Sábado,15,P42,1
+SA50,sabado,Linha 03,Sábado,16,P43,1
+SA50,sabado,Linha 03,Sábado,17,P44,1
+SA50,sabado,Linha 03,Sábado,18,P06,1
+SA50,sabado,Linha 03,Sábado,19,P45,1
+SA50,sabado,Linha 03,Sábado,20,P46,1
+SA50,sabado,Linha 03,Sábado,21,P30,1
+SA50,sabado,Linha 03,Sábado,22,P28,1
+SA50,sabado,Linha 03,Sábado,23,P29,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,1,P01,0
+FR60,feriasRecessos,Linha 02,Férias e Recessos,2,P02,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,3,P03,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,4,P04,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,5,P05,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,6,P06,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,7,P07,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,8,P08,3
+FR60,feriasRecessos,Linha 02,Férias e Recessos,9,P09,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,10,P10,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,11,P11,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,12,P12,4
+FR60,feriasRecessos,Linha 02,Férias e Recessos,13,P13,2
+FR60,feriasRecessos,Linha 02,Férias e Recessos,14,P14,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,15,P15,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,16,P16,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,17,P17,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,18,P18,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,19,P19,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,20,P20,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,21,P21,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,22,P22,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,23,P23,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,24,P24,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,25,P25,2
+FR60,feriasRecessos,Linha 02,Férias e Recessos,26,P26,2
+FR60,feriasRecessos,Linha 02,Férias e Recessos,27,P27,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,28,P28,1
+FR60,feriasRecessos,Linha 02,Férias e Recessos,29,P29,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,1,P01,0
+FR80,feriasRecessos,Linha 03,Férias e Recessos,2,P02,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,3,P31,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,4,P32,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,5,P33,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,6,P34,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,7,P05,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,8,P35,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,9,P36,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,10,P37,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,11,P38,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,12,P39,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,13,P40,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,14,P41,3
+FR80,feriasRecessos,Linha 03,Férias e Recessos,15,P42,2
+FR80,feriasRecessos,Linha 03,Férias e Recessos,16,P43,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,17,P44,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,18,P06,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,19,P45,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,20,P46,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,21,P30,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,22,P28,1
+FR80,feriasRecessos,Linha 03,Férias e Recessos,23,P29,1
