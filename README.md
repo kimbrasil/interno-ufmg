@@ -3,7 +3,7 @@
 > **Plugin WordPress para gestão e consulta do transporte interno da UFMG (Campus Pampulha)**. Centraliza linhas, variantes de trajeto, itinerários, paradas georreferenciadas e grades horárias em uma única base de dados, disponibilizando essas informações por meio de um shortcode público, uma PWA instalável com funcionamento offline, uma API REST e um painel administrativo completo para manutenção e importação dos dados operacionais.
 
 - **Nome:** Interno UFMG - Rotas e Horários
-- **Versão:** 2.1.0
+- **Versão:** 2.1.1
 - **Autor:** Bruno Bicalho - UFMG
 - **Licença:** GPL-2.0+
 - **Text Domain:** `interno-ufmg`

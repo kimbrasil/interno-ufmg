@@ -3,35 +3,35 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$payload      = Interno_UFMG_Data::get_payload();
+$interno_payload      = Interno_UFMG_Data::get_payload();
 // Garantir que meta.diaAtual exista para o JS
-if ( ! isset( $payload['meta'] ) ) {
-	$payload['meta'] = array();
+if ( ! isset( $interno_payload['meta'] ) ) {
+	$interno_payload['meta'] = array();
 }
-$payload['meta']['diaAtual'] = Interno_UFMG_Data::get_current_day_category();
+$interno_payload['meta']['diaAtual'] = Interno_UFMG_Data::get_current_day_category();
 
-$manifest_url = esc_url( home_url( '/interno/manifest.json' ) );
-$sw_url       = esc_url( home_url( '/interno/sw.js' ) );
-$css_url      = esc_url( plugins_url( 'public/pwa/pwa.css', INTERNO_UFMG_PLUGIN_FILE ) );
-$js_url       = esc_url( plugins_url( 'public/pwa/pwa.js', INTERNO_UFMG_PLUGIN_FILE ) );
-$icon_base    = esc_url( plugins_url( 'public/pwa/icons/', INTERNO_UFMG_PLUGIN_FILE ) );
-$icon_192     = $icon_base . 'icon-192.png';
-$icon_512     = $icon_base . 'icon-512.png';
+$interno_manifest_url = esc_url( home_url( '/interno/manifest.json' ) );
+$interno_sw_url       = esc_url( home_url( '/interno/sw.js' ) );
+$interno_css_url      = esc_url( plugins_url( 'public/pwa/pwa.css', INTERNO_UFMG_PLUGIN_FILE ) );
+$interno_js_url       = esc_url( plugins_url( 'public/pwa/pwa.js', INTERNO_UFMG_PLUGIN_FILE ) );
+$interno_icon_base    = esc_url( plugins_url( 'public/pwa/icons/', INTERNO_UFMG_PLUGIN_FILE ) );
+$interno_icon_192     = $interno_icon_base . 'icon-192.png';
+$interno_icon_512     = $interno_icon_base . 'icon-512.png';
 
-$leaflet_css  = esc_url( plugins_url( 'public/vendor/leaflet/leaflet.css', INTERNO_UFMG_PLUGIN_FILE ) );
-$leaflet_js   = esc_url( plugins_url( 'public/vendor/leaflet/leaflet.js', INTERNO_UFMG_PLUGIN_FILE ) );
-$ant_path_js  = esc_url( plugins_url( 'public/vendor/leaflet-ant-path/leaflet-ant-path.js', INTERNO_UFMG_PLUGIN_FILE ) );
-	
-$sw_static_assets = wp_json_encode( array(
+$interno_leaflet_css  = esc_url( plugins_url( 'public/vendor/leaflet/leaflet.css', INTERNO_UFMG_PLUGIN_FILE ) );
+$interno_leaflet_js   = esc_url( plugins_url( 'public/vendor/leaflet/leaflet.js', INTERNO_UFMG_PLUGIN_FILE ) );
+$interno_ant_path_js  = esc_url( plugins_url( 'public/vendor/leaflet-ant-path/leaflet-ant-path.js', INTERNO_UFMG_PLUGIN_FILE ) );
+
+$interno_sw_static_assets = wp_json_encode( array(
 	home_url( '/interno/' ),
-	$css_url,
-	$js_url,
-	$manifest_url,
-	$icon_192,
-	$icon_512,
-	$leaflet_css,
-	$leaflet_js,
-	$ant_path_js,
+	$interno_css_url,
+	$interno_js_url,
+	$interno_manifest_url,
+	$interno_icon_192,
+	$interno_icon_512,
+	$interno_leaflet_css,
+	$interno_leaflet_js,
+	$interno_ant_path_js,
 ) );
 ?>
 <!DOCTYPE html>
@@ -47,17 +47,17 @@ $sw_static_assets = wp_json_encode( array(
 <meta name="application-name" content="Interno UFMG">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="msapplication-TileColor" content="#003366">
-<meta name="msapplication-TileImage" content="<?php echo esc_url( $icon_192 ); ?>">
+<meta name="msapplication-TileImage" content="<?php echo esc_url( $interno_icon_192 ); ?>">
 <meta name="msapplication-config" content="<?php echo esc_url( plugins_url( 'public/pwa/browserconfig.xml', INTERNO_UFMG_PLUGIN_FILE ) ); ?>">
-<link rel="manifest" href="<?php echo esc_url( $manifest_url ); ?>">
+<link rel="manifest" href="<?php echo esc_url( $interno_manifest_url ); ?>">
 <?php // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet ?>
-<link rel="stylesheet" href="<?php echo esc_url( $css_url ); ?>">
+<link rel="stylesheet" href="<?php echo esc_url( $interno_css_url ); ?>">
 <?php // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet ?>
-<link rel="stylesheet" href="<?php echo esc_url( $leaflet_css ); ?>">
-<link rel="apple-touch-icon" href="<?php echo esc_url( $icon_192 ); ?>">
-<link rel="icon" type="image/svg+xml" href="<?php echo esc_url( $icon_base . 'icon.svg' ); ?>">
-<link rel="icon" type="image/png" sizes="192x192" href="<?php echo esc_url( $icon_192 ); ?>">
-<link rel="icon" type="image/png" sizes="512x512" href="<?php echo esc_url( $icon_512 ); ?>">
+<link rel="stylesheet" href="<?php echo esc_url( $interno_leaflet_css ); ?>">
+<link rel="apple-touch-icon" href="<?php echo esc_url( $interno_icon_192 ); ?>">
+<link rel="icon" type="image/svg+xml" href="<?php echo esc_url( $interno_icon_base . 'icon.svg' ); ?>">
+<link rel="icon" type="image/png" sizes="192x192" href="<?php echo esc_url( $interno_icon_192 ); ?>">
+<link rel="icon" type="image/png" sizes="512x512" href="<?php echo esc_url( $interno_icon_512 ); ?>">
 <link rel="mask-icon" href="<?php echo esc_url( plugins_url( 'public/pwa/icons/icon.svg', INTERNO_UFMG_PLUGIN_FILE ) ); ?>" color="#003366">
 <title>Interno UFMG - Transporte Interno</title>
 <meta name="description" content="Mapa interativo, linhas, horários, itinerários e próximos ônibus do transporte interno da UFMG Campus Pampulha.">
@@ -71,10 +71,14 @@ window.internoPwaConfig = {
 	version: "<?php echo esc_js( INTERNO_UFMG_VERSION ); ?>",
 	i18n: {
 		partindoAgora: "<?php echo esc_js( __( 'Partindo agora', 'interno-ufmg' ) ); ?>",
-		/* translators: 1: Minutes until departure */
-		emMinutos: "<?php echo esc_js( __( 'Em %d min', 'interno-ufmg' ) ); ?>",
-		/* translators: 1: Hours until departure, 2: Minutes until departure */
-		emHorasMinutos: "<?php echo esc_js( __( 'Em %1$dh %2$dmin', 'interno-ufmg' ) ); ?>",
+		emMinutos: "<?php
+			/* translators: 1: Minutes until departure */
+			echo esc_js( __( 'Em %d min', 'interno-ufmg' ) );
+		?>",
+		emHorasMinutos: "<?php
+			/* translators: 1: Hours until departure, 2: Minutes until departure */
+			echo esc_js( __( 'Em %1$dh %2$dmin', 'interno-ufmg' ) );
+		?>",
 		amanha: "<?php echo esc_js( __( 'Amanhã', 'interno-ufmg' ) ); ?>",
 		segunda: "<?php echo esc_js( __( 'Segunda', 'interno-ufmg' ) ); ?>",
 	},
@@ -176,26 +180,28 @@ window.internoPwaConfig = {
 
 <div id="pwa-overlay" class="pwa-overlay" aria-hidden="true"></div>
 
-<script id="interno-pwa-payload" type="application/json"><?php echo wp_json_encode( $payload ); ?></script>
+<script id="interno-pwa-payload" type="application/json"><?php echo wp_json_encode( $interno_payload ); ?></script>
 <?php // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedScript ?>
-<script src="<?php echo esc_url( $leaflet_js ); ?>"></script>
+<script src="<?php echo esc_url( $interno_leaflet_js ); ?>"></script>
 <?php // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedScript ?>
-<script src="<?php echo esc_url( $ant_path_js ); ?>"></script>
+<script src="<?php echo esc_url( $interno_ant_path_js ); ?>"></script>
 <?php // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedScript ?>
-<script src="<?php echo esc_url( $js_url ); ?>"></script>
+<script src="<?php echo esc_url( $interno_js_url ); ?>"></script>
 
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('<?php echo esc_url( $sw_url ); ?>', {
+    navigator.serviceWorker.register('<?php echo esc_url( $interno_sw_url ); ?>', {
       scope: '<?php echo esc_url( home_url( '/interno/' ) ); ?>'
     })
       .then(reg => {
         const sendConfig = (sw) => {
           sw.postMessage({
             type: 'configure',
-            // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-            assets: <?php echo $sw_static_assets; ?>,
+            assets: <?php
+            // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Encoded with wp_json_encode().
+            echo $interno_sw_static_assets;
+            ?>,
             scope: '<?php echo esc_js( wp_make_link_relative( home_url( '/interno/' ) ) ); ?>',
             offlinePage: '<?php echo esc_js( home_url( '/interno/' ) ); ?>'
           });
@@ -303,7 +309,7 @@ setTimeout(hideSplash, 2500);
 
 <div id="pwa-splash" class="pwa-splash" aria-hidden="true">
   <div class="pwa-splash-content">
-    <img src="<?php echo esc_url( $icon_192 ); ?>" alt="" width="96" height="96">
+    <img src="<?php echo esc_url( $interno_icon_192 ); ?>" alt="" width="96" height="96">
     <h1>Interno UFMG</h1>
     <p>Carregando mapa do campus...</p>
     <div class="pwa-splash-spinner"></div>

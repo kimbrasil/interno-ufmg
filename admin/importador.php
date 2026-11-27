@@ -248,9 +248,11 @@ class Interno_UFMG_Importador {
 		$paradas_json = null;
 		if ( 'ambos' === $target || 'paradas' === $target ) {
 			if ( 'csv_upload' === $source ) {
-				if ( ! empty( $_FILES['file_paradas']['tmp_name'] ) && is_uploaded_file( $_FILES['file_paradas']['tmp_name'] ) ) {
-					$paradas_csv = true;
-					$paradas_content = file_get_contents( $_FILES['file_paradas']['tmp_name'] );
+				// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Temporary file path provided by PHP.
+				$tmp_paradas = isset( $_FILES['file_paradas']['tmp_name'] ) ? $_FILES['file_paradas']['tmp_name'] : '';
+				if ( ! empty( $tmp_paradas ) && is_uploaded_file( $tmp_paradas ) ) {
+					$paradas_csv     = true;
+					$paradas_content = file_get_contents( $tmp_paradas );
 					// Converter CSV para JSON
 					$paradas_json = self::csv_to_json_paradas( $paradas_content );
 					if ( empty( $paradas_json ) || ! isset( $paradas_json['paradas'] ) ) {
@@ -262,8 +264,10 @@ class Interno_UFMG_Importador {
 					return;
 				}
 			} elseif ( 'upload' === $source ) {
-				if ( ! empty( $_FILES['file_paradas']['tmp_name'] ) && is_uploaded_file( $_FILES['file_paradas']['tmp_name'] ) ) {
-					$paradas_json = file_get_contents( $_FILES['file_paradas']['tmp_name'] );
+				// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Temporary file path provided by PHP.
+				$tmp_paradas = isset( $_FILES['file_paradas']['tmp_name'] ) ? $_FILES['file_paradas']['tmp_name'] : '';
+				if ( ! empty( $tmp_paradas ) && is_uploaded_file( $tmp_paradas ) ) {
+					$paradas_json = file_get_contents( $tmp_paradas );
 				} else {
 					self::set_notice( 'error', __( 'Por favor, selecione o arquivo paradas.json para upload.', 'interno-ufmg' ) );
 					return;
@@ -281,9 +285,11 @@ class Interno_UFMG_Importador {
 		$linhas_json = null;
 		if ( 'ambos' === $target || 'linhas' === $target ) {
 			if ( 'csv_upload' === $source ) {
-				if ( ! empty( $_FILES['file_linhas']['tmp_name'] ) && is_uploaded_file( $_FILES['file_linhas']['tmp_name'] ) ) {
-					$linhas_csv = true;
-					$linhas_content = file_get_contents( $_FILES['file_linhas']['tmp_name'] );
+				// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Temporary file path provided by PHP.
+				$tmp_linhas = isset( $_FILES['file_linhas']['tmp_name'] ) ? $_FILES['file_linhas']['tmp_name'] : '';
+				if ( ! empty( $tmp_linhas ) && is_uploaded_file( $tmp_linhas ) ) {
+					$linhas_csv     = true;
+					$linhas_content = file_get_contents( $tmp_linhas );
 					// Converter CSV para JSON
 					$linhas_json = self::csv_to_json_linhas( $linhas_content );
 					if ( empty( $linhas_json ) || ! isset( $linhas_json['categoriasDias'] ) ) {
@@ -295,8 +301,10 @@ class Interno_UFMG_Importador {
 					return;
 				}
 			} elseif ( 'upload' === $source ) {
-				if ( ! empty( $_FILES['file_linhas']['tmp_name'] ) && is_uploaded_file( $_FILES['file_linhas']['tmp_name'] ) ) {
-					$linhas_json = file_get_contents( $_FILES['file_linhas']['tmp_name'] );
+				// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Temporary file path provided by PHP.
+				$tmp_linhas = isset( $_FILES['file_linhas']['tmp_name'] ) ? $_FILES['file_linhas']['tmp_name'] : '';
+				if ( ! empty( $tmp_linhas ) && is_uploaded_file( $tmp_linhas ) ) {
+					$linhas_json = file_get_contents( $tmp_linhas );
 				} else {
 					self::set_notice( 'error', __( 'Por favor, selecione o arquivo linhas.json para upload.', 'interno-ufmg' ) );
 					return;
@@ -369,6 +377,22 @@ class Interno_UFMG_Importador {
 			}
 		}
 
+		$existing_map = array();
+		if ( ! $limpar ) {
+			$existing_ids = get_posts( array(
+				'post_type'      => 'interno_ponto',
+				'posts_per_page' => -1,
+				'post_status'    => 'any',
+				'fields'         => 'ids',
+			) );
+			foreach ( $existing_ids as $pid ) {
+				$ext_id = get_post_meta( $pid, '_interno_ponto_id_externo', true );
+				if ( '' !== $ext_id && ! isset( $existing_map[ $ext_id ] ) ) {
+					$existing_map[ $ext_id ] = $pid;
+				}
+			}
+		}
+
 		$count = 0;
 		foreach ( $paradas_raw as $p ) {
 			$id_parada = sanitize_text_field( $p['idParada'] ); // ex: P01
@@ -382,15 +406,7 @@ class Interno_UFMG_Importador {
 			$lng = isset( $p['coordenadas'][1] ) ? floatval( $p['coordenadas'][1] ) : 0.0;
 
 			// Verifica se já existe por idParada
-			$existing = get_posts( array(
-				'post_type'   => 'interno_ponto',
-				'meta_key'    => '_interno_ponto_id_externo',
-				'meta_value'  => $id_parada,
-				'post_status' => 'any',
-				'fields'      => 'ids',
-			) );
-
-			$post_id = ! empty( $existing ) ? $existing[0] : 0;
+			$post_id = isset( $existing_map[ $id_parada ] ) ? $existing_map[ $id_parada ] : 0;
 
 			if ( ! $post_id ) {
 				$post_id = wp_insert_post( array(

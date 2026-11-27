@@ -253,8 +253,8 @@ function interno_ufmg_render_calendario_page() {
 		update_option(
 			'interno_ufmg_calendario',
 			array(
-				'datas'      => isset( $_POST['datas'] ) ? trim( wp_unslash( $_POST['datas'] ) ) : '',
-				'intervalos' => isset( $_POST['intervalos'] ) ? trim( wp_unslash( $_POST['intervalos'] ) ) : '',
+				'datas'      => isset( $_POST['datas'] ) ? trim( sanitize_textarea_field( wp_unslash( $_POST['datas'] ) ) ) : '',
+				'intervalos' => isset( $_POST['intervalos'] ) ? trim( sanitize_textarea_field( wp_unslash( $_POST['intervalos'] ) ) ) : '',
 			)
 		);
 	}

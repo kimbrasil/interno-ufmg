@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Interno UFMG - Rotas e Horários
  * Description:       Gerenciamento e exibição de linhas, horários e itinerários dos ônibus internos da UFMG com mapas interativos e design de alto contraste.
- * Version:           2.1.0
+ * Version:           2.1.1
  * Author:            Bruno Bicalho - UFMG
  * Author URI:        https://ufmg.br/pra/
  * License:           GPL-2.0+
@@ -250,7 +250,8 @@ function interno_ufmg_pwa_template_redirect() {
 
 	// Fallback caso as rewrite rules ainda não tenham sido flushed
 	if ( ! $is_manifest && ! $is_sw && ! $is_pwa && ! empty( $_SERVER['REQUEST_URI'] ) ) {
-		$request_path = trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'], PHP_URL_PATH ), '/' );
+		$request_uri  = sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) );
+		$request_path = trim( (string) wp_parse_url( $request_uri, PHP_URL_PATH ), '/' );
 		$site_path    = trim( (string) wp_parse_url( home_url(), PHP_URL_PATH ), '/' );
 		$rel_path     = $site_path ? trim( (string) preg_replace( '#^' . preg_quote( $site_path, '#' ) . '#', '', $request_path ), '/' ) : $request_path;
 
@@ -309,8 +310,11 @@ add_action( 'template_redirect', 'interno_ufmg_pwa_template_redirect', 1 );
  * PWA: Header Service-Worker-Allowed para permitir scope amplo caso sw.js seja servido diretamente.
  */
 function interno_ufmg_sw_headers() {
-	if ( isset( $_SERVER['REQUEST_URI'] ) && strpos( $_SERVER['REQUEST_URI'], 'sw.js' ) !== false ) {
-		header( 'Service-Worker-Allowed: /' );
+	if ( isset( $_SERVER['REQUEST_URI'] ) ) {
+		$request_uri = sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) );
+		if ( strpos( $request_uri, 'sw.js' ) !== false ) {
+			header( 'Service-Worker-Allowed: /' );
+		}
 	}
 }
 add_action( 'send_headers', 'interno_ufmg_sw_headers' );

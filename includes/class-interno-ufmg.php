@@ -54,7 +54,6 @@ class Interno_UFMG {
 	 * Inicializa os hooks do WordPress.
 	 */
 	private function init_hooks() {
-		add_action( 'plugins_loaded', array( $this, 'load_textdomain' ) );
 		add_action( 'wp_enqueue_scripts', array( $this, 'register_frontend_assets' ) );
 
 		// Inicializa o registro de Custom Post Types
@@ -82,7 +81,7 @@ class Interno_UFMG {
 	public function register_frontend_assets() {
 		// Ícones Dashicons do WordPress no Frontend
 		if ( ! wp_style_is( 'dashicons', 'registered' ) ) {
-			wp_register_style( 'dashicons', includes_url( 'css/dashicons.min.css' ), array(), null );
+			wp_register_style( 'dashicons', includes_url( 'css/dashicons.min.css' ), array(), get_bloginfo( 'version' ) );
 		}
 
 		// Leaflet Core
@@ -165,16 +164,5 @@ class Interno_UFMG {
 			)
 		);
 
-	}
-
-	/**
-	 * Carrega arquivos de tradução.
-	 */
-	public function load_textdomain() {
-		load_plugin_textdomain(
-			'interno-ufmg',
-			false,
-			dirname( INTERNO_UFMG_PLUGIN_BASENAME ) . '/languages'
-		);
 	}
 }

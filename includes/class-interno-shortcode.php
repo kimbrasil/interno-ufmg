@@ -245,7 +245,7 @@ class Interno_UFMG_Shortcode {
 			wp_register_script( 'leaflet-ant-path-js', plugins_url( 'public/vendor/leaflet-ant-path/leaflet-ant-path.js', INTERNO_UFMG_PLUGIN_FILE ), array( 'leaflet-js' ), '1.3.0', true );
 		}
 		if ( ! wp_style_is( 'dashicons', 'registered' ) ) {
-			wp_register_style( 'dashicons', includes_url( 'css/dashicons.min.css' ), array(), null );
+			wp_register_style( 'dashicons', includes_url( 'css/dashicons.min.css' ), array(), get_bloginfo( 'version' ) );
 		}
 
 		wp_enqueue_style( 'dashicons' );
