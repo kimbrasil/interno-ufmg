@@ -335,6 +335,7 @@ class Interno_UFMG_Importador {
 
 		// Feedback
 		$details = sprintf(
+			/* translators: 1: Processed stops count, 2: Processed lines count */
 			__( 'Foram processadas %1$d paradas e %2$d linhas com seus respectivos itinerários e grades horárias.', 'interno-ufmg' ),
 			$count_p,
 			$count_l

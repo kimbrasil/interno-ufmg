@@ -128,10 +128,12 @@ class Interno_UFMG_Shortcode {
 					$dep['countdown_text'] = __( 'Partindo agora', 'interno-ufmg' );
 					$dep['urgente']        = true;
 				} elseif ( $diff < 60 ) {
+					/* translators: 1: Minutes until departure */
 					$dep['countdown_text'] = sprintf( __( 'Em %d min', 'interno-ufmg' ), $diff );
 					$dep['urgente']        = ( $diff <= 10 );
 				} else {
-					$dep['countdown_text'] = sprintf( __( 'Em %dh %dmin', 'interno-ufmg' ), floor( $diff / 60 ), $diff % 60 );
+					/* translators: 1: Hours until departure, 2: Minutes until departure */
+					$dep['countdown_text'] = sprintf( __( 'Em %1$dh %2$dmin', 'interno-ufmg' ), floor( $diff / 60 ), $diff % 60 );
 					$dep['urgente']        = false;
 				}
 
@@ -234,13 +236,13 @@ class Interno_UFMG_Shortcode {
 	 */
 	public static function enqueue_assets() {
 		if ( ! wp_style_is( 'leaflet-css', 'registered' ) ) {
-			wp_register_style( 'leaflet-css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', array(), '1.9.4' );
+			wp_register_style( 'leaflet-css', plugins_url( 'public/vendor/leaflet/leaflet.css', INTERNO_UFMG_PLUGIN_FILE ), array(), '1.9.4' );
 		}
 		if ( ! wp_script_is( 'leaflet-js', 'registered' ) ) {
-			wp_register_script( 'leaflet-js', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js', array(), '1.9.4', true );
+			wp_register_script( 'leaflet-js', plugins_url( 'public/vendor/leaflet/leaflet.js', INTERNO_UFMG_PLUGIN_FILE ), array(), '1.9.4', true );
 		}
 		if ( ! wp_script_is( 'leaflet-ant-path-js', 'registered' ) ) {
-			wp_register_script( 'leaflet-ant-path-js', 'https://unpkg.com/leaflet-ant-path@1.3.0/dist/leaflet-ant-path.js', array( 'leaflet-js' ), '1.3.0', true );
+			wp_register_script( 'leaflet-ant-path-js', plugins_url( 'public/vendor/leaflet-ant-path/leaflet-ant-path.js', INTERNO_UFMG_PLUGIN_FILE ), array( 'leaflet-js' ), '1.3.0', true );
 		}
 		if ( ! wp_style_is( 'dashicons', 'registered' ) ) {
 			wp_register_style( 'dashicons', includes_url( 'css/dashicons.min.css' ), array(), null );

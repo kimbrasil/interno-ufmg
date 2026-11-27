@@ -39,8 +39,8 @@ class Interno_UFMG_Metaboxes {
 			return;
 		}
 
-		wp_enqueue_style( 'leaflet-css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', array(), '1.9.4' );
-		wp_enqueue_script( 'leaflet-js', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js', array(), '1.9.4', true );
+		wp_enqueue_style( 'leaflet-css', INTERNO_UFMG_PLUGIN_URL . 'public/vendor/leaflet/leaflet.css', array(), '1.9.4' );
+		wp_enqueue_script( 'leaflet-js', INTERNO_UFMG_PLUGIN_URL . 'public/vendor/leaflet/leaflet.js', array(), '1.9.4', true );
 
 		wp_enqueue_style( 'wp-color-picker' );
 		wp_enqueue_script( 'wp-color-picker' );

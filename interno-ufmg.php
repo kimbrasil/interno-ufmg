@@ -217,9 +217,9 @@ function interno_ufmg_render_sw() {
 		plugins_url( 'public/pwa/pwa.js', INTERNO_UFMG_PLUGIN_FILE ),
 		$icon_base . 'icon-192.png',
 		$icon_base . 'icon-512.png',
-		'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
-		'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',
-		'https://unpkg.com/leaflet-ant-path@1.3.0/dist/leaflet-ant-path.js',
+		plugins_url( 'public/vendor/leaflet/leaflet.css', INTERNO_UFMG_PLUGIN_FILE ),
+		plugins_url( 'public/vendor/leaflet/leaflet.js', INTERNO_UFMG_PLUGIN_FILE ),
+		plugins_url( 'public/vendor/leaflet-ant-path/leaflet-ant-path.js', INTERNO_UFMG_PLUGIN_FILE ),
 	);
 
 	$config = array(
@@ -234,6 +234,7 @@ function interno_ufmg_render_sw() {
 	header( 'Cache-Control: no-cache, no-store, must-revalidate' );
 
 	echo "const PWA_CONFIG = " . wp_json_encode( $config, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . ";\n";
+	// phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_readfile
 	readfile( $sw_file );
 	exit;
 }

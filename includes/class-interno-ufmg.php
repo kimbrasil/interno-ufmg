@@ -88,13 +88,13 @@ class Interno_UFMG {
 		// Leaflet Core
 		wp_register_style(
 			'leaflet-css',
-			'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
+			INTERNO_UFMG_PLUGIN_URL . 'public/vendor/leaflet/leaflet.css',
 			array(),
 			'1.9.4'
 		);
 		wp_register_script(
 			'leaflet-js',
-			'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',
+			INTERNO_UFMG_PLUGIN_URL . 'public/vendor/leaflet/leaflet.js',
 			array(),
 			'1.9.4',
 			true
@@ -103,7 +103,7 @@ class Interno_UFMG {
 		// Leaflet Ant Path (Animação das rotas)
 		wp_register_script(
 			'leaflet-ant-path-js',
-			'https://unpkg.com/leaflet-ant-path@1.3.0/dist/leaflet-ant-path.js',
+			INTERNO_UFMG_PLUGIN_URL . 'public/vendor/leaflet-ant-path/leaflet-ant-path.js',
 			array( 'leaflet-js' ),
 			'1.3.0',
 			true
@@ -146,8 +146,10 @@ class Interno_UFMG {
 				'dayCat'    => Interno_UFMG_Data::get_current_day_category(),
 				'i18n'      => array(
 					'partindoAgora' => __( 'Partindo agora', 'interno-ufmg' ),
+					/* translators: 1: Minutes until departure */
 					'emMinutos'     => __( 'Em %d min', 'interno-ufmg' ),
-					'emHorasMinutos'=> __( 'Em %dh %dmin', 'interno-ufmg' ),
+					/* translators: 1: Hours until departure, 2: Minutes until departure */
+					'emHorasMinutos'=> __( 'Em %1$dh %2$dmin', 'interno-ufmg' ),
 					'amanha'        => __( 'Amanhã', 'interno-ufmg' ),
 					'segunda'       => __( 'Segunda', 'interno-ufmg' ),
 				),

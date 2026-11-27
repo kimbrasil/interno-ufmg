@@ -91,7 +91,10 @@ $interno_dias_map = array(
 						data-hora="<?php echo esc_attr( $card['horario'] ); ?>"
 						style="--card-line-color: <?php echo esc_attr( $card['cor'] ); ?>;"
 						role="button" tabindex="0"
-						title="<?php echo esc_attr( sprintf( __( 'Ver o trajeto das %s no mapa', 'interno-ufmg' ), $card['horario'] ) ); ?>">
+						title="<?php
+						/* translators: %s: Departure time */
+						echo esc_attr( sprintf( __( 'Ver o trajeto das %s no mapa', 'interno-ufmg' ), $card['horario'] ) );
+						?>">
 						<div class="bus-card-top">
 							<span class="bus-card-badge" style="background-color: <?php echo esc_attr( $card['cor'] ); ?>;">
 								<?php echo esc_html( $card['numero'] ); ?>
@@ -245,14 +248,22 @@ $interno_dias_map = array(
 									<?php else : ?>
 										<div class="interno-table-summary">
 											<span><strong><?php echo esc_html( $dia_info['desc'] ); ?></strong></span>
-											<span><?php echo esc_html( sprintf( _n( '%d partida programada', '%d partidas programadas', $total_dia, 'interno-ufmg' ), $total_dia ) ); ?></span>
+											<span>
+												<?php
+												/* translators: %d: Number of departures */
+												echo esc_html( sprintf( _n( '%d partida programada', '%d partidas programadas', $total_dia, 'interno-ufmg' ), $total_dia ) );
+												?>
+											</span>
 										</div>
 
 										<?php if ( count( $variantes_dia ) > 1 ) : ?>
 											<div class="interno-sublinhas-filter-bar" role="group" aria-label="<?php esc_attr_e( 'Filtrar por trajeto', 'interno-ufmg' ); ?>">
 												<span class="filter-bar-label"><?php esc_html_e( 'Trajetos:', 'interno-ufmg' ); ?></span>
 												<button type="button" class="sublinha-filter-btn active" data-rota="all" data-dia="<?php echo esc_attr( $dia_key ); ?>" data-line-id="<?php echo esc_attr( $linha['id'] ); ?>"
-													title="<?php echo esc_attr( sprintf( __( '%d partidas no período', 'interno-ufmg' ), $total_dia ) ); ?>">
+													title="<?php
+													/* translators: %d: Number of departures */
+													echo esc_attr( sprintf( __( '%d partidas no período', 'interno-ufmg' ), $total_dia ) );
+													?>">
 													<?php esc_html_e( 'Todos', 'interno-ufmg' ); ?>
 													<span class="sublinha-pill-count"><?php echo esc_html( $total_dia ); ?></span>
 												</button>
@@ -263,7 +274,10 @@ $interno_dias_map = array(
 														data-slug="<?php echo esc_attr( $s_info['slug'] ); ?>"
 														data-dia="<?php echo esc_attr( $dia_key ); ?>"
 														data-line-id="<?php echo esc_attr( $linha['id'] ); ?>"
-														title="<?php echo esc_attr( sprintf( __( '%1$d partidas atendem este trajeto — %2$s', 'interno-ufmg' ), $s_info['total'], $s_info['descricao'] ) ); ?>">
+														title="<?php
+														/* translators: 1: Number of departures, 2: Route description */
+														echo esc_attr( sprintf( __( '%1$d partidas atendem este trajeto — %2$s', 'interno-ufmg' ), $s_info['total'], $s_info['descricao'] ) );
+														?>">
 														<?php echo esc_html( $s_info['nome'] ); ?>
 														<span class="sublinha-pill-count"><?php echo esc_html( $s_info['total'] ); ?></span>
 													</button>
@@ -303,6 +317,7 @@ $interno_dias_map = array(
 																			data-line-id="<?php echo esc_attr( $linha['id'] ); ?>"
 																			aria-pressed="false"
 																			title="<?php
+																			/* translators: %s: Combined route badges */
 																			echo esc_attr(
 																				! empty( $dep['combinada'] )
 																					? sprintf( __( 'Este horário atende em conjunto: %s', 'interno-ufmg' ), implode( ' + ', $badges ) )
@@ -367,7 +382,10 @@ $interno_dias_map = array(
 								<?php esc_html_e( 'Itinerário e Paradas', 'interno-ufmg' ); ?>
 							</h4>
 							<span class="itinerary-count" data-role="itinerary-count">
-								<?php echo esc_html( sprintf( _n( '%d parada', '%d paradas', count( $itinerario_ini ), 'interno-ufmg' ), count( $itinerario_ini ) ) ); ?>
+								<?php
+								/* translators: %d: Number of stops */
+								echo esc_html( sprintf( _n( '%d parada', '%d paradas', count( $itinerario_ini ), 'interno-ufmg' ), count( $itinerario_ini ) ) );
+								?>
 							</span>
 						</div>
 
@@ -399,7 +417,10 @@ $interno_dias_map = array(
 							$step_num = 1;
 							foreach ( $itinerario_ini as $ponto ) :
 								?>
-								<li class="interno-timeline-item" data-ponto-id="<?php echo esc_attr( $ponto['idParada'] ); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr( sprintf( __( 'Focalizar parada %s no mapa', 'interno-ufmg' ), $ponto['nome'] ) ); ?>">
+								<li class="interno-timeline-item" data-ponto-id="<?php echo esc_attr( $ponto['idParada'] ); ?>" tabindex="0" role="button" aria-label="<?php
+								/* translators: %s: Stop name */
+								echo esc_attr( sprintf( __( 'Focalizar parada %s no mapa', 'interno-ufmg' ), $ponto['nome'] ) );
+								?>">
 									<div class="timeline-bullet-col">
 										<span class="timeline-bullet" style="background-color: <?php echo esc_attr( $linha['cor'] ); ?>;"><?php echo esc_html( $step_num++ ); ?></span>
 										<span class="timeline-line"></span>
